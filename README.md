@@ -1,5 +1,3 @@
-:::writing{variant="document" id="62841"}
-
 \# AI Operations \& Customer Success Copilot
 
 
@@ -451,6 +449,4 @@ The objective of this project is to demonstrate how generative AI, knowledge ret
 \- Project Repository: \[AI Operations \& Customer Success Copilot](https://github.com/Dania1011/AI-Operations-and-Customer-Success-Copilot)
 
 
-
-:::
 
