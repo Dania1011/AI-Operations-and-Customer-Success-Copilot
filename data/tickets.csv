@@ -1,0 +1,151 @@
+ticket_id,customer_id,subject,description,category,priority,status,channel,assigned_team,created_at,resolution_date,sla_target_hours,resolution_time_hours,sla_status
+TKT-1001,CUST-1001,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Low,Closed,Phone,Technical Support,2026-07-20 05:59:00,2026-07-24 23:40:13,48,113.69,Breached
+TKT-1002,CUST-1003,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,Low,Closed,Phone,Data Operations,2026-02-12 18:59:00,2026-02-14 03:31:30,48,32.54,Met
+TKT-1003,CUST-1028,Incorrect report values,Customer reports discrepancies in generated report values.,Reporting,Medium,Open,Live Chat,Data Operations,2026-11-25 12:02:25,,24,,On Track
+TKT-1004,CUST-1011,Account login failure,Customer reports repeated login failures.,Account Access,Medium,Open,Email,Technical Support,2026-11-25 11:25:05,,24,,On Track
+TKT-1005,CUST-1009,Data export failure,Customer cannot export the requested data.,Data Management,High,Open,Phone,Data Operations,2026-11-25 19:22:26,,8,,On Track
+TKT-1006,CUST-1024,Unable to reset password,Customer is unable to reset their account password.,Account Access,Medium,Closed,Email,Data Operations,2026-05-31 20:59:00,2026-06-02 03:34:24,24,30.59,Breached
+TKT-1007,CUST-1007,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Medium,In Progress,Web Portal,Customer Success,2026-11-24 22:30:17,,24,,Overdue
+TKT-1008,CUST-1018,Account login failure,Customer reports repeated login failures.,Account Access,Low,Closed,Phone,Data Operations,2026-03-17 08:59:00,2026-03-18 11:25:09,48,26.44,Met
+TKT-1009,CUST-1013,Account locked unexpectedly,Customer account appears to be locked.,Account Access,High,Open,Live Chat,Data Operations,2026-11-25 17:45:15,,8,,On Track
+TKT-1010,CUST-1007,Application loading slowly,Customer reports slow application loading times.,Technical Support,High,Open,Live Chat,Technical Support,2026-11-25 18:27:27,,8,,On Track
+TKT-1011,CUST-1028,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Critical,Open,Web Portal,Technical Support,2026-11-25 19:55:12,,4,,Overdue
+TKT-1012,CUST-1019,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,High,In Progress,Phone,Billing Operations,2026-11-25 22:14:56,,8,,On Track
+TKT-1013,CUST-1015,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,Low,Closed,Phone,Product Support,2026-07-08 19:59:00,2026-07-13 12:02:28,48,112.06,Breached
+TKT-1014,CUST-1029,Account login failure,Customer reports repeated login failures.,Account Access,Low,In Progress,Web Portal,Product Support,2026-11-21 07:32:26,,48,,Overdue
+TKT-1015,CUST-1010,Unable to reset password,Customer is unable to reset their account password.,Account Access,Low,Open,Email,Product Support,2026-11-22 11:54:45,,48,,Overdue
+TKT-1016,CUST-1017,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,High,Closed,Email,Data Operations,2026-07-02 22:59:00,2026-07-03 00:24:18,8,1.42,Met
+TKT-1017,CUST-1025,Subscription renewal issue,Customer is experiencing an issue with subscription renewal.,Billing,Medium,In Progress,Web Portal,Product Support,2026-11-23 04:21:51,,24,,Overdue
+TKT-1018,CUST-1019,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,High,Open,Live Chat,Technical Support,2026-11-25 13:37:15,,8,,Overdue
+TKT-1019,CUST-1014,Incorrect report values,Customer reports discrepancies in generated report values.,Reporting,Medium,Closed,Phone,Customer Success,2026-04-23 23:59:00,2026-04-24 22:19:38,24,22.34,Met
+TKT-1020,CUST-1030,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Low,In Progress,Live Chat,Customer Success,2026-11-20 12:52:46,,48,,Overdue
+TKT-1021,CUST-1015,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,High,Resolved,Phone,Technical Support,2026-08-14 11:59:00,2026-08-16 04:02:47,8,40.06,Breached
+TKT-1022,CUST-1028,Account locked unexpectedly,Customer account appears to be locked.,Account Access,Low,In Progress,Live Chat,Technical Support,2026-11-25 20:59:38,,48,,On Track
+TKT-1023,CUST-1014,Application loading slowly,Customer reports slow application loading times.,Technical Support,Medium,In Progress,Web Portal,Product Support,2026-11-25 00:17:24,,24,,On Track
+TKT-1024,CUST-1024,Duplicate billing transaction,Customer reports being charged more than once.,Billing,Medium,Open,Live Chat,Technical Support,2026-11-25 15:16:34,,24,,On Track
+TKT-1025,CUST-1005,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Medium,Closed,Live Chat,Data Operations,2026-02-13 23:59:00,2026-02-15 13:08:40,24,37.16,Breached
+TKT-1026,CUST-1007,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Low,Resolved,Web Portal,Data Operations,2026-04-08 02:59:00,2026-04-09 05:24:49,48,26.43,Met
+TKT-1027,CUST-1016,Duplicate billing transaction,Customer reports being charged more than once.,Billing,Medium,In Progress,Email,Customer Success,2026-11-25 09:49:36,,24,,On Track
+TKT-1028,CUST-1028,Account login failure,Customer reports repeated login failures.,Account Access,Medium,Closed,Web Portal,Data Operations,2026-04-30 16:59:00,2026-05-01 11:32:39,24,18.56,Met
+TKT-1029,CUST-1023,Unable to reset password,Customer is unable to reset their account password.,Account Access,Low,Closed,Web Portal,Customer Success,2026-08-22 01:59:00,2026-08-24 16:37:13,48,62.64,Breached
+TKT-1030,CUST-1002,Request for export functionality,Customer requests an additional report export option.,Reporting,High,Resolved,Phone,Data Operations,2026-02-22 06:59:00,2026-02-25 06:50:31,8,71.86,Breached
+TKT-1031,CUST-1025,Data export failure,Customer cannot export the requested data.,Data Management,Medium,Resolved,Web Portal,Customer Success,2026-03-22 09:59:00,2026-03-23 17:49:37,24,31.84,Breached
+TKT-1032,CUST-1008,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Low,Resolved,Live Chat,Data Operations,2026-10-12 01:59:00,2026-10-13 12:59:05,48,35.0,Met
+TKT-1033,CUST-1009,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,High,Resolved,Phone,Customer Success,2026-05-08 01:59:00,2026-05-08 21:10:01,8,19.18,Breached
+TKT-1034,CUST-1007,Account locked unexpectedly,Customer account appears to be locked.,Account Access,Medium,In Progress,Web Portal,Technical Support,2026-11-23 18:56:57,,24,,Overdue
+TKT-1035,CUST-1025,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Medium,Open,Live Chat,Data Operations,2026-11-25 00:22:19,,24,,On Track
+TKT-1036,CUST-1008,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,High,In Progress,Web Portal,Billing Operations,2026-11-23 11:12:06,,8,,Overdue
+TKT-1037,CUST-1018,Unable to reset password,Customer is unable to reset their account password.,Account Access,Low,Resolved,Email,Data Operations,2026-09-12 09:59:00,2026-09-13 08:36:32,48,22.63,Met
+TKT-1038,CUST-1009,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,High,In Progress,Web Portal,Billing Operations,2026-11-25 17:19:16,,8,,On Track
+TKT-1039,CUST-1012,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,Medium,Resolved,Email,Customer Success,2026-08-10 23:59:00,2026-08-14 02:55:20,24,74.94,Breached
+TKT-1040,CUST-1008,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Medium,Open,Web Portal,Billing Operations,2026-11-23 11:28:40,,24,,Overdue
+TKT-1041,CUST-1010,Account locked unexpectedly,Customer account appears to be locked.,Account Access,Medium,Closed,Web Portal,Customer Success,2026-10-13 05:59:00,2026-10-16 17:09:59,24,83.18,Breached
+TKT-1042,CUST-1021,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,High,Resolved,Email,Billing Operations,2026-02-21 10:59:00,2026-02-24 18:42:15,8,79.72,Breached
+TKT-1043,CUST-1003,Request for export functionality,Customer requests an additional report export option.,Reporting,Medium,Open,Web Portal,Technical Support,2026-11-25 18:38:21,,24,,On Track
+TKT-1044,CUST-1017,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,Closed,Web Portal,Data Operations,2026-07-06 13:59:00,2026-07-10 20:20:13,24,102.35,Breached
+TKT-1045,CUST-1027,Account locked unexpectedly,Customer account appears to be locked.,Account Access,High,In Progress,Web Portal,Billing Operations,2026-11-25 17:15:37,,8,,On Track
+TKT-1046,CUST-1029,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,Medium,In Progress,Phone,Technical Support,2026-11-24 10:37:28,,24,,Overdue
+TKT-1047,CUST-1015,Account login failure,Customer reports repeated login failures.,Account Access,Critical,Open,Live Chat,Product Support,2026-11-25 21:05:51,,4,,On Track
+TKT-1048,CUST-1015,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,High,Open,Live Chat,Technical Support,2026-11-25 20:56:51,,8,,On Track
+TKT-1049,CUST-1019,Incorrect report values,Customer reports discrepancies in generated report values.,Reporting,Medium,Closed,Live Chat,Customer Success,2026-05-20 18:59:00,2026-05-22 07:57:11,24,36.97,Breached
+TKT-1050,CUST-1023,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,High,Open,Live Chat,Customer Success,2026-11-25 17:34:27,,8,,On Track
+TKT-1051,CUST-1011,Subscription renewal issue,Customer is experiencing an issue with subscription renewal.,Billing,Low,In Progress,Email,Technical Support,2026-11-23 22:44:26,,48,,Overdue
+TKT-1052,CUST-1010,Account locked unexpectedly,Customer account appears to be locked.,Account Access,Low,Open,Phone,Product Support,2026-11-24 01:55:43,,48,,On Track
+TKT-1053,CUST-1002,Incorrect report values,Customer reports discrepancies in generated report values.,Reporting,Low,Open,Phone,Billing Operations,2026-11-24 20:58:04,,48,,On Track
+TKT-1054,CUST-1020,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,High,Open,Web Portal,Technical Support,2026-11-23 21:32:09,,8,,Overdue
+TKT-1055,CUST-1014,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Medium,Resolved,Phone,Technical Support,2026-10-21 18:59:00,2026-10-25 18:18:22,24,95.32,Breached
+TKT-1056,CUST-1020,Request for export functionality,Customer requests an additional report export option.,Reporting,Low,In Progress,Live Chat,Data Operations,2026-11-24 14:22:27,,48,,On Track
+TKT-1057,CUST-1011,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,High,Open,Live Chat,Product Support,2026-11-25 23:34:56,,8,,On Track
+TKT-1058,CUST-1019,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Medium,In Progress,Web Portal,Billing Operations,2026-11-25 08:54:04,,24,,On Track
+TKT-1059,CUST-1022,Data export failure,Customer cannot export the requested data.,Data Management,Low,Resolved,Email,Billing Operations,2026-07-14 13:59:00,2026-07-15 04:46:40,48,14.79,Met
+TKT-1060,CUST-1025,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Low,Resolved,Web Portal,Data Operations,2026-10-24 17:59:00,2026-10-27 08:40:39,48,62.69,Breached
+TKT-1061,CUST-1020,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,Medium,Resolved,Live Chat,Product Support,2026-09-14 14:59:00,2026-09-16 20:07:08,24,53.14,Breached
+TKT-1062,CUST-1023,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,High,Closed,Phone,Billing Operations,2026-02-11 23:59:00,2026-02-14 18:42:04,8,66.72,Breached
+TKT-1063,CUST-1003,Subscription renewal issue,Customer is experiencing an issue with subscription renewal.,Billing,Low,Closed,Email,Customer Success,2026-03-10 01:59:00,2026-03-11 13:42:53,48,35.73,Met
+TKT-1064,CUST-1023,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,In Progress,Phone,Data Operations,2026-11-23 22:24:27,,24,,Overdue
+TKT-1065,CUST-1009,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,High,Resolved,Email,Billing Operations,2026-06-21 05:59:00,2026-06-24 03:59:39,8,70.01,Breached
+TKT-1066,CUST-1022,Data export failure,Customer cannot export the requested data.,Data Management,Low,In Progress,Live Chat,Billing Operations,2026-11-24 00:24:43,,48,,On Track
+TKT-1067,CUST-1019,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,High,Resolved,Live Chat,Data Operations,2026-05-09 11:59:00,2026-05-14 10:36:16,8,118.62,Breached
+TKT-1068,CUST-1026,Duplicate billing transaction,Customer reports being charged more than once.,Billing,Medium,Open,Email,Data Operations,2026-11-18 15:28:16,,24,,Overdue
+TKT-1069,CUST-1003,Data export failure,Customer cannot export the requested data.,Data Management,Low,In Progress,Email,Billing Operations,2026-11-22 14:18:13,,48,,Overdue
+TKT-1070,CUST-1028,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Critical,Open,Phone,Technical Support,2026-11-25 19:52:34,,4,,Overdue
+TKT-1071,CUST-1029,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Critical,Resolved,Live Chat,Billing Operations,2026-04-14 19:59:00,2026-04-16 02:02:34,4,30.06,Breached
+TKT-1072,CUST-1014,Incorrect report values,Customer reports discrepancies in generated report values.,Reporting,Medium,Open,Email,Product Support,2026-11-25 06:02:02,,24,,On Track
+TKT-1073,CUST-1009,Data export failure,Customer cannot export the requested data.,Data Management,High,Open,Live Chat,Product Support,2026-11-25 18:34:11,,8,,On Track
+TKT-1074,CUST-1009,Data export failure,Customer cannot export the requested data.,Data Management,Low,Open,Web Portal,Technical Support,2026-11-17 01:07:40,,48,,Overdue
+TKT-1075,CUST-1022,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,High,Resolved,Web Portal,Billing Operations,2026-07-26 04:59:00,2026-07-30 05:24:47,8,96.43,Breached
+TKT-1076,CUST-1008,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Medium,Resolved,Email,Technical Support,2026-06-15 09:59:00,2026-06-15 14:57:13,24,4.97,Met
+TKT-1077,CUST-1012,Subscription renewal issue,Customer is experiencing an issue with subscription renewal.,Billing,Critical,In Progress,Phone,Customer Success,2026-11-25 15:32:55,,4,,Overdue
+TKT-1078,CUST-1009,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Low,In Progress,Email,Data Operations,2026-11-12 18:10:16,,48,,Overdue
+TKT-1079,CUST-1028,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,Medium,Resolved,Live Chat,Product Support,2026-09-18 09:59:00,2026-09-20 06:50:42,24,44.86,Breached
+TKT-1080,CUST-1024,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Medium,Resolved,Email,Customer Success,2026-03-24 23:59:00,2026-03-28 02:42:33,24,74.73,Breached
+TKT-1081,CUST-1018,Application loading slowly,Customer reports slow application loading times.,Technical Support,Low,Open,Web Portal,Billing Operations,2026-11-25 08:18:50,,48,,On Track
+TKT-1082,CUST-1008,Request for export functionality,Customer requests an additional report export option.,Reporting,High,In Progress,Phone,Data Operations,2026-11-25 15:47:53,,8,,Overdue
+TKT-1083,CUST-1007,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Medium,Open,Email,Billing Operations,2026-11-25 17:20:09,,24,,On Track
+TKT-1084,CUST-1028,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Critical,Open,Email,Billing Operations,2026-11-25 23:18:25,,4,,On Track
+TKT-1085,CUST-1007,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,High,Open,Live Chat,Customer Success,2026-11-25 20:01:48,,8,,On Track
+TKT-1086,CUST-1012,Duplicate billing transaction,Customer reports being charged more than once.,Billing,Medium,Open,Email,Customer Success,2026-11-25 06:55:58,,24,,On Track
+TKT-1087,CUST-1004,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Medium,Closed,Live Chat,Data Operations,2026-11-05 22:59:00,2026-11-10 22:48:54,24,119.83,Breached
+TKT-1088,CUST-1028,Data export failure,Customer cannot export the requested data.,Data Management,Medium,Open,Email,Technical Support,2026-11-23 17:06:52,,24,,Overdue
+TKT-1089,CUST-1013,Request for export functionality,Customer requests an additional report export option.,Reporting,Medium,In Progress,Email,Technical Support,2026-11-25 05:44:04,,24,,On Track
+TKT-1090,CUST-1008,Data export failure,Customer cannot export the requested data.,Data Management,High,In Progress,Email,Billing Operations,2026-11-25 22:07:58,,8,,On Track
+TKT-1091,CUST-1027,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Critical,Open,Phone,Product Support,2026-11-25 14:29:28,,4,,Overdue
+TKT-1092,CUST-1025,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Low,Resolved,Live Chat,Billing Operations,2026-09-28 05:59:00,2026-09-30 19:21:55,48,61.38,Breached
+TKT-1093,CUST-1005,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,High,Open,Email,Billing Operations,2026-11-25 15:25:51,,8,,Overdue
+TKT-1094,CUST-1021,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Critical,Closed,Email,Customer Success,2026-07-04 01:59:00,2026-07-07 21:42:36,4,91.73,Breached
+TKT-1095,CUST-1030,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Medium,Open,Web Portal,Technical Support,2026-11-25 05:54:17,,24,,On Track
+TKT-1096,CUST-1011,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,Medium,Resolved,Email,Customer Success,2026-09-01 04:59:00,2026-09-01 11:54:18,24,6.92,Met
+TKT-1097,CUST-1003,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,In Progress,Web Portal,Billing Operations,2026-11-25 00:43:35,,24,,On Track
+TKT-1098,CUST-1017,Application loading slowly,Customer reports slow application loading times.,Technical Support,Critical,In Progress,Email,Customer Success,2026-11-25 23:12:21,,4,,On Track
+TKT-1099,CUST-1024,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,High,In Progress,Live Chat,Technical Support,2026-11-25 17:36:31,,8,,On Track
+TKT-1100,CUST-1014,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Medium,Resolved,Email,Data Operations,2026-11-10 13:59:00,2026-11-11 11:26:10,24,21.45,Met
+TKT-1101,CUST-1020,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Low,Closed,Web Portal,Technical Support,2026-07-19 10:59:00,2026-07-22 10:03:32,48,71.08,Breached
+TKT-1102,CUST-1017,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Medium,In Progress,Phone,Billing Operations,2026-11-23 21:23:15,,24,,Overdue
+TKT-1103,CUST-1012,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,High,Open,Phone,Product Support,2026-11-25 17:33:14,,8,,On Track
+TKT-1104,CUST-1019,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Medium,Closed,Live Chat,Customer Success,2026-04-09 21:59:00,2026-04-12 06:47:05,24,56.8,Breached
+TKT-1105,CUST-1021,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Low,Resolved,Email,Billing Operations,2026-03-29 09:59:00,2026-03-29 15:27:30,48,5.48,Met
+TKT-1106,CUST-1012,Application loading slowly,Customer reports slow application loading times.,Technical Support,Critical,Closed,Web Portal,Data Operations,2026-02-10 00:59:00,2026-02-14 12:35:33,4,107.61,Breached
+TKT-1107,CUST-1015,Request for export functionality,Customer requests an additional report export option.,Reporting,Medium,In Progress,Phone,Technical Support,2026-11-24 22:21:50,,24,,Overdue
+TKT-1108,CUST-1002,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Medium,Closed,Live Chat,Billing Operations,2026-06-29 11:59:00,2026-07-01 13:37:36,24,49.64,Breached
+TKT-1109,CUST-1011,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,Critical,Resolved,Email,Billing Operations,2026-10-03 06:59:00,2026-10-06 16:42:37,4,81.73,Breached
+TKT-1110,CUST-1010,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Medium,Resolved,Live Chat,Technical Support,2026-09-09 12:59:00,2026-09-11 02:54:03,24,37.92,Breached
+TKT-1111,CUST-1021,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,High,Resolved,Live Chat,Product Support,2026-05-12 03:59:00,2026-05-16 03:11:27,8,95.21,Breached
+TKT-1112,CUST-1027,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,Medium,Resolved,Web Portal,Product Support,2026-05-19 23:59:00,2026-05-21 20:07:56,24,44.15,Breached
+TKT-1113,CUST-1006,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,High,Resolved,Phone,Customer Success,2026-09-02 21:59:00,2026-09-04 10:10:57,8,36.2,Breached
+TKT-1114,CUST-1026,Unable to reset password,Customer is unable to reset their account password.,Account Access,Medium,Resolved,Live Chat,Product Support,2026-09-14 04:59:00,2026-09-16 02:48:46,24,45.83,Breached
+TKT-1115,CUST-1006,Payment status not updated,Customer payment was completed but the status remains pending.,Billing,Low,Resolved,Web Portal,Technical Support,2026-04-24 12:59:00,2026-04-27 22:28:13,48,81.49,Breached
+TKT-1116,CUST-1008,Data export failure,Customer cannot export the requested data.,Data Management,Medium,Resolved,Phone,Product Support,2026-07-21 14:59:00,2026-07-26 10:53:21,24,115.91,Breached
+TKT-1117,CUST-1026,Data export failure,Customer cannot export the requested data.,Data Management,Low,Open,Web Portal,Billing Operations,2026-11-24 00:45:51,,48,,On Track
+TKT-1118,CUST-1028,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Critical,In Progress,Email,Product Support,2026-11-25 22:14:37,,4,,On Track
+TKT-1119,CUST-1014,Account locked unexpectedly,Customer account appears to be locked.,Account Access,Low,Open,Live Chat,Technical Support,2026-11-25 13:52:46,,48,,On Track
+TKT-1120,CUST-1011,Account login failure,Customer reports repeated login failures.,Account Access,Low,Resolved,Phone,Technical Support,2026-06-27 08:59:00,2026-06-30 20:48:57,48,83.83,Breached
+TKT-1121,CUST-1005,Data import unsuccessful,Customer reports that a data import operation failed.,Data Management,Medium,Open,Email,Billing Operations,2026-11-23 17:49:06,,24,,Overdue
+TKT-1122,CUST-1008,Application unavailable,Customer reports that the application is unavailable.,Technical Support,High,Open,Email,Technical Support,2026-11-25 05:34:39,,8,,Overdue
+TKT-1123,CUST-1010,Data export failure,Customer cannot export the requested data.,Data Management,Critical,In Progress,Phone,Technical Support,2026-11-25 21:24:22,,4,,On Track
+TKT-1124,CUST-1001,Data export failure,Customer cannot export the requested data.,Data Management,Low,Open,Live Chat,Billing Operations,2026-11-25 05:59:04,,48,,On Track
+TKT-1125,CUST-1019,System connection failure,Customer cannot establish a connection to the system.,Technical Support,High,In Progress,Phone,Data Operations,2026-11-23 19:20:29,,8,,Overdue
+TKT-1126,CUST-1002,Application loading slowly,Customer reports slow application loading times.,Technical Support,High,Resolved,Live Chat,Billing Operations,2026-03-02 11:59:00,2026-03-07 10:41:20,8,118.71,Breached
+TKT-1127,CUST-1018,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,High,Resolved,Live Chat,Billing Operations,2026-10-27 03:59:00,2026-10-28 20:28:56,8,40.5,Breached
+TKT-1128,CUST-1004,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,In Progress,Web Portal,Billing Operations,2026-11-23 03:26:05,,24,,Overdue
+TKT-1129,CUST-1024,Data synchronization delay,Customer reports delays in data synchronization.,Data Management,Critical,Resolved,Live Chat,Billing Operations,2026-09-29 21:59:00,2026-10-01 14:00:20,4,40.02,Breached
+TKT-1130,CUST-1010,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Medium,Resolved,Web Portal,Billing Operations,2026-04-06 22:59:00,2026-04-10 14:28:27,24,87.49,Breached
+TKT-1131,CUST-1030,Application loading slowly,Customer reports slow application loading times.,Technical Support,Medium,In Progress,Email,Data Operations,2026-11-24 23:07:19,,24,,Overdue
+TKT-1132,CUST-1026,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Critical,Open,Live Chat,Data Operations,2026-11-25 21:55:53,,4,,On Track
+TKT-1133,CUST-1003,Dashboard not updating,Customer dashboard does not display the latest information.,Reporting,High,In Progress,Live Chat,Customer Success,2026-11-25 20:07:52,,8,,On Track
+TKT-1134,CUST-1025,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Medium,Open,Web Portal,Customer Success,2026-11-25 22:17:32,,24,,On Track
+TKT-1135,CUST-1022,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Medium,Resolved,Live Chat,Customer Success,2026-08-23 12:59:00,2026-08-26 02:31:30,24,61.54,Breached
+TKT-1136,CUST-1004,Subscription renewal issue,Customer is experiencing an issue with subscription renewal.,Billing,Low,Open,Email,Billing Operations,2026-11-25 10:34:31,,48,,On Track
+TKT-1137,CUST-1010,Data export failure,Customer cannot export the requested data.,Data Management,Low,Resolved,Web Portal,Product Support,2026-10-14 19:59:00,2026-10-19 16:41:47,48,116.71,Breached
+TKT-1138,CUST-1021,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Medium,Resolved,Phone,Product Support,2026-08-19 19:59:00,2026-08-22 00:27:53,24,52.48,Breached
+TKT-1139,CUST-1030,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Low,Resolved,Phone,Customer Success,2026-06-08 01:59:00,2026-06-09 05:48:51,48,27.83,Met
+TKT-1140,CUST-1017,System connection failure,Customer cannot establish a connection to the system.,Technical Support,Low,In Progress,Phone,Billing Operations,2026-11-25 09:08:26,,48,,On Track
+TKT-1141,CUST-1020,Report generation delay,Customer reports that reports are taking too long to generate.,Reporting,High,Closed,Email,Technical Support,2026-10-28 03:59:00,2026-11-01 00:44:05,8,92.75,Breached
+TKT-1142,CUST-1009,Incorrect invoice amount,Customer reports an incorrect amount on their invoice.,Billing,Low,In Progress,Web Portal,Product Support,2026-11-25 16:51:13,,48,,On Track
+TKT-1143,CUST-1003,Account locked unexpectedly,Customer account appears to be locked.,Account Access,High,In Progress,Phone,Billing Operations,2026-11-23 13:33:08,,8,,Overdue
+TKT-1144,CUST-1005,Unexpected application error,Customer encounters an unexpected application error.,Technical Support,Medium,Open,Web Portal,Technical Support,2026-11-25 01:55:07,,24,,On Track
+TKT-1145,CUST-1008,Duplicate billing transaction,Customer reports being charged more than once.,Billing,Low,Closed,Phone,Customer Success,2026-03-10 07:59:00,2026-03-12 16:32:03,48,56.55,Breached
+TKT-1146,CUST-1029,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,Open,Web Portal,Customer Success,2026-11-25 02:08:26,,24,,On Track
+TKT-1147,CUST-1016,Application unavailable,Customer reports that the application is unavailable.,Technical Support,Medium,Resolved,Phone,Billing Operations,2026-05-17 11:59:00,2026-05-19 08:31:47,24,44.55,Breached
+TKT-1148,CUST-1013,Multi-factor authentication issue,Customer cannot complete multi-factor authentication.,Account Access,Medium,Open,Email,Data Operations,2026-11-25 17:48:29,,24,,On Track
+TKT-1149,CUST-1004,Missing records in dashboard,Customer reports missing records in the dashboard.,Data Management,Medium,Closed,Phone,Customer Success,2026-03-05 11:59:00,2026-03-08 00:29:33,24,60.51,Breached
+TKT-1150,CUST-1002,Account locked unexpectedly,Customer account appears to be locked.,Account Access,High,In Progress,Web Portal,Customer Success,2026-11-24 17:28:59,,8,,Overdue

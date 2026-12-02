@@ -1,0 +1,31 @@
+customer_id,company_name,industry,subscription_plan,region,account_status,customer_since
+CUST-1001,AeroLink Solutions,Manufacturing,Basic,North America,Active,2025-01-13
+CUST-1002,BlueWave Technologies,Finance,Basic,North America,Active,2023-02-05
+CUST-1003,CloudBridge Systems,Retail,Basic,North America,Active,2025-03-08
+CUST-1004,DataSphere Global,Finance,Enterprise,North America,Active,2023-05-09
+CUST-1005,Elevate Digital,Retail,Basic,Middle East,Active,2026-05-16
+CUST-1006,FinEdge Solutions,Telecommunications,Basic,Middle East,Active,2024-11-06
+CUST-1007,GreenPath Analytics,Finance,Basic,Asia Pacific,Active,2025-11-21
+CUST-1008,Horizon Tech,Retail,Basic,Asia Pacific,Active,2023-01-09
+CUST-1009,Innova Systems,Healthcare,Basic,Middle East,Active,2024-04-14
+CUST-1010,JetStream Technologies,Technology,Enterprise,Asia Pacific,Active,2023-03-04
+CUST-1011,KeyStone Analytics,Finance,Enterprise,North America,Active,2025-02-17
+CUST-1012,LumenWorks,Telecommunications,Professional,North America,Active,2025-11-04
+CUST-1013,MetroCore Solutions,Retail,Professional,Middle East,Active,2025-06-30
+CUST-1014,NexaCloud,Healthcare,Professional,Europe,Active,2026-01-03
+CUST-1015,Orbit Technologies,Airlines,Enterprise,Europe,Active,2025-06-29
+CUST-1016,PrimeLogic Systems,Retail,Professional,Asia Pacific,Active,2024-08-03
+CUST-1017,QuantumEdge,Telecommunications,Basic,Europe,Active,2024-08-21
+CUST-1018,RapidScale Technologies,Retail,Professional,North America,Active,2023-03-25
+CUST-1019,Skyline Digital,Manufacturing,Professional,Europe,Inactive,2024-03-10
+CUST-1020,TerraNova Systems,Manufacturing,Professional,Europe,Active,2025-08-17
+CUST-1021,Unified Data Solutions,Finance,Enterprise,Asia Pacific,Inactive,2023-02-19
+CUST-1022,Vertex Innovations,Retail,Professional,Europe,Active,2023-07-21
+CUST-1023,WaveFront Technologies,Retail,Basic,North America,Active,2025-07-20
+CUST-1024,Xenon Systems,Manufacturing,Basic,Middle East,Active,2024-04-01
+CUST-1025,YellowStone Digital,Retail,Enterprise,Middle East,Active,2023-04-22
+CUST-1026,Zenith Analytics,Telecommunications,Basic,North America,Active,2022-10-25
+CUST-1027,AlphaCore Technologies,Healthcare,Basic,Asia Pacific,Inactive,2025-07-10
+CUST-1028,BrightPath Systems,Retail,Basic,Asia Pacific,Active,2023-07-25
+CUST-1029,CrestPoint Solutions,Technology,Enterprise,Asia Pacific,Active,2025-07-20
+CUST-1030,DeltaBridge Technologies,Healthcare,Basic,North America,Active,2023-09-02
